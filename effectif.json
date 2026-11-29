@@ -1,0 +1,260 @@
+{
+ "s1": {
+  "coach": {
+   "nom": "",
+   "role": "Entraîneur",
+   "photo": ""
+  },
+  "joueurs": [
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Gardien",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Gardien",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   }
+  ]
+ },
+ "s2": {
+  "coach": {
+   "nom": "",
+   "role": "Entraîneur",
+   "photo": ""
+  },
+  "joueurs": [
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Gardien",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Gardien",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Défenseur",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Milieu",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "",
+    "poste": "Attaquant",
+    "photo": ""
+   }
+  ]
+ }
+}

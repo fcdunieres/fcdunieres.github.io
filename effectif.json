@@ -118,9 +118,9 @@
  },
  "s2": {
   "coach": {
-   "nom": "",
+   "nom": "Frédéric Pelissier",
    "role": "Entraîneur",
-   "photo": ""
+   "photo": "img/j/pelissier-coach.jpg"
   },
   "joueurs": [
    {

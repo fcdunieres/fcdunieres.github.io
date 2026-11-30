@@ -38,9 +38,9 @@
    },
    {
     "num": "",
-    "nom": "Anthony Pelissier",
-    "poste": "",
-    "photo": ""
+    "nom": "Anthony Pélissier",
+    "poste": "Défenseur",
+    "photo": "img/j/pelissier-a.jpg"
    },
    {
     "num": "",
@@ -58,14 +58,14 @@
    {
     "num": "",
     "nom": "Théo Duplay",
-    "poste": "",
-    "photo": ""
+    "poste": "Attaquant",
+    "photo": "img/j/duplay.jpg"
    },
    {
     "num": "",
-    "nom": "Jules L.",
-    "poste": "",
-    "photo": ""
+    "nom": "Jules Le Jaouen",
+    "poste": "Attaquant",
+    "photo": "img/j/lejaouen-j.jpg"
    },
    {
     "num": "",
@@ -132,9 +132,9 @@
    },
    {
     "num": "",
-    "nom": "Tom L.",
-    "poste": "",
-    "photo": ""
+    "nom": "Tom Le Jaouen",
+    "poste": "Milieu",
+    "photo": "img/j/lejaouen-t.jpg"
    },
    {
     "num": "",
@@ -162,9 +162,9 @@
    },
    {
     "num": "",
-    "nom": "Louca Pelissier",
-    "poste": "",
-    "photo": ""
+    "nom": "Louca Pélissier",
+    "poste": "Attaquant",
+    "photo": "img/j/pelissier-l.jpg"
    },
    {
     "num": "",
@@ -235,8 +235,8 @@
    {
     "num": "",
     "nom": "Romain Carrot",
-    "poste": "",
-    "photo": ""
+    "poste": "Milieu",
+    "photo": "img/j/carrot.jpg"
    },
    {
     "num": "",

@@ -1,9 +1,9 @@
 {
  "s1": {
   "coach": {
-   "nom": "",
+   "nom": "Belarmino Fernandes",
    "role": "Entraîneur",
-   "photo": ""
+   "photo": "img/j/fernandes-coach.jpg"
   },
   "joueurs": [
    {

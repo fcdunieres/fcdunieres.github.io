@@ -360,7 +360,7 @@ header{background:rgba(10,12,22,.78);box-shadow:0 1px 0 rgba(215,17,26,.9),0 6px
   const order = ['Gardien','Défenseur','Milieu','Attaquant',''];
   document.getElementById('groups').innerHTML = order.map(po => {
    const L = t.joueurs.filter(j => (j.poste||'')===po); if(!L.length) return '';
-   return `<div class="group"><h3>${plural[po]} <span>${L.length}</span></h3><div class="squad">${L.map(j=>card(j,j.poste||'Joueur')).join('')}</div></div>`;
+   return `<div class="group"><h3>${plural[po]} <span>${L.length}</span></h3><div class="squad">${L.map(j=>card(j,(j.poste||'Joueur')+(j.cap?' · Capitaine':''))).join('')}</div></div>`;
   }).join('');
   const miss = c.nom?0:1;
   document.getElementById('todo').textContent = miss ? 'Effectif établi d’après les feuilles de match officielles, en cours de mise à jour.' : '';

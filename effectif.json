@@ -21,20 +21,20 @@
    {
     "num": "",
     "nom": "Aurélien Almeida",
-    "poste": "",
-    "photo": ""
+    "poste": "Milieu",
+    "photo": "img/j/almeida-a.jpg"
    },
    {
     "num": "",
-    "nom": "Illies Angaribo",
-    "poste": "",
-    "photo": ""
+    "nom": "Illiès Angaribo",
+    "poste": "Attaquant",
+    "photo": "img/j/angaribo.jpg"
    },
    {
     "num": "",
     "nom": "Yannis Moulin",
-    "poste": "",
-    "photo": ""
+    "poste": "Défenseur",
+    "photo": "img/j/moulin.jpg"
    },
    {
     "num": "",
@@ -45,14 +45,15 @@
    {
     "num": "",
     "nom": "Maxime Graillon",
-    "poste": "",
-    "photo": ""
+    "poste": "Milieu",
+    "photo": "img/j/graillon.jpg",
+    "cap": true
    },
    {
     "num": "",
-    "nom": "Lenny D.",
-    "poste": "",
-    "photo": ""
+    "nom": "Lenny Duchamp",
+    "poste": "Milieu",
+    "photo": "img/j/duchamp.jpg"
    },
    {
     "num": "",

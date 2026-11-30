@@ -8,116 +8,110 @@
   "joueurs": [
    {
     "num": "",
-    "nom": "",
+    "nom": "Lilian Varagnat",
     "poste": "Gardien",
-    "photo": ""
+    "photo": "img/j/varagnat.jpg"
    },
    {
     "num": "",
-    "nom": "",
+    "nom": "Robin Peyrard",
     "poste": "Défenseur",
+    "photo": "img/j/peyrard.jpg"
+   },
+   {
+    "num": "",
+    "nom": "Aurélien Almeida",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Illies Angaribo",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Yannis Moulin",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Anthony Pelissier",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Maxime Graillon",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Lenny D.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Théo Duplay",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Jules L.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Jordan D.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Léo Souchon",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Thomas Farina",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Patrick D.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Léo Fernandes",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Jean C.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Bastien F.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
-    "photo": ""
-   },
-   {
-    "num": "",
-    "nom": "",
-    "poste": "Attaquant",
-    "photo": ""
-   },
-   {
-    "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Matthis F.",
+    "poste": "",
     "photo": ""
    }
   ]
@@ -131,116 +125,134 @@
   "joueurs": [
    {
     "num": "",
-    "nom": "",
-    "poste": "Gardien",
+    "nom": "Axel G.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Tom L.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Jordan A.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Nael S.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Clément M.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Nathan F.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Défenseur",
+    "nom": "Louca Pelissier",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Timothy C.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Gaétan P.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Anthony M.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Johan P.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Rémi C.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Milieu",
+    "nom": "Sylvain R.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Enzo Culas",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Jérémy A.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Arthur G.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Pierre S.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Timéo P.",
+    "poste": "",
     "photo": ""
    },
    {
     "num": "",
-    "nom": "",
-    "poste": "Attaquant",
+    "nom": "Romain Carrot",
+    "poste": "",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "Ryan C.",
+    "poste": "",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "Laurent G.",
+    "poste": "",
+    "photo": ""
+   },
+   {
+    "num": "",
+    "nom": "Enzo A.",
+    "poste": "",
     "photo": ""
    }
   ]

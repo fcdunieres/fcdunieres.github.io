@@ -353,17 +353,17 @@ header{background:rgba(10,12,22,.78);box-shadow:0 1px 0 rgba(215,17,26,.9),0 6px
  const K = 's1', SIL = '<svg class="sil" viewBox="0 0 100 110" aria-hidden="true"><circle cx="50" cy="30" r="20" fill="#fff"/><path d="M10 110c0-26 18-44 40-44s40 18 40 44z" fill="#fff"/></svg>';
  const esc = s => String(s??'').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const card = (p, sub) => `<div class="pl ${p.nom?'':'todo'}">${p.photo?`<img class="photo" src="${esc(p.photo)}" alt="${esc(p.nom)}">`:SIL}<img class="crest" src="img/blason.png" alt="">${p.num?`<span class="num">${esc(p.num)}</span>`:''}<div class="id"><b>${esc(p.nom||'Nom à venir')}</b><small>${esc(sub)}</small></div></div>`;
- const plural = {Gardien:'Gardiens',Défenseur:'Défenseurs',Milieu:'Milieux',Attaquant:'Attaquants'};
+ const plural = {Gardien:'Gardien',Défenseur:'Défenseurs',Milieu:'Milieux',Attaquant:'Attaquants','':'Joueurs'};
  fetch('effectif.json',{cache:'no-store'}).then(r=>r.json()).then(all => {
   const t = all[K], c = t.coach;
   document.getElementById('coach').innerHTML = `${card(c, c.role||'Entraîneur')}<div><span class="lbl">${esc(c.role||'Entraîneur')}</span><h3>${esc(c.nom||'Nom à venir')}</h3><p>Le staff et l'effectif de la saison 2026-2027.</p></div>`;
-  const order = ['Gardien','Défenseur','Milieu','Attaquant'];
+  const order = ['Gardien','Défenseur','Milieu','Attaquant',''];
   document.getElementById('groups').innerHTML = order.map(po => {
-   const L = t.joueurs.filter(j => j.poste===po); if(!L.length) return '';
-   return `<div class="group"><h3>${plural[po]} <span>${L.length}</span></h3><div class="squad">${L.map(j=>card(j,j.poste)).join('')}</div></div>`;
+   const L = t.joueurs.filter(j => (j.poste||'')===po); if(!L.length) return '';
+   return `<div class="group"><h3>${plural[po]} <span>${L.length}</span></h3><div class="squad">${L.map(j=>card(j,j.poste||'Joueur')).join('')}</div></div>`;
   }).join('');
-  const miss = t.joueurs.filter(j=>!j.nom).length + (c.nom?0:1);
-  document.getElementById('todo').textContent = miss ? `Effectif en cours de mise à jour (${miss} fiche${miss>1?'s':''} à compléter).` : '';
+  const miss = c.nom?0:1;
+  document.getElementById('todo').textContent = miss ? 'Effectif établi d’après les feuilles de match officielles, en cours de mise à jour.' : '';
  }).catch(()=>{document.getElementById('groups').innerHTML='<div class="empty">Effectif indisponible pour le moment.</div>';});
 }
 </script>

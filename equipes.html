@@ -14,8 +14,14 @@
 <meta property="og:image" content="https://fcdunieres.github.io/img/hero.jpg">
 <meta property="og:locale" content="fr_FR">
 <link rel="icon" href="img/favicon.png" sizes="192x192" type="image/png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/source-sans-3-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:swap;src:url(fonts/oswald-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Oswald';font-style:normal;font-weight:200 700;font-display:swap;src:url(fonts/oswald-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/source-sans-3-latin-ext-wght-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:200 900;font-display:swap;src:url(fonts/source-sans-3-latin-wght-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+</style>
 <style>
 /* VOICE: fier, chaleureux, club de village qui fête son siècle — un programme de match, pas une brochure.
    IDEA: le programme officiel d'un jour de match : en-tête de club, grande affiche, rubriques numérotées par la date.
@@ -288,26 +294,26 @@ header{background:rgba(10,12,22,.78);box-shadow:0 1px 0 rgba(215,17,26,.9),0 6px
 <body>
 <header>
  <nav class="nav" aria-label="Navigation principale">
-  <a class="brand" href="index.html"><img src="img/blason.png" alt="">FC Dunières</a>
+  <a class="brand" href="index.html"><img src="img/blason-s.webp" alt="">FC Dunières</a>
   <div class="links"><a href="club.html">Le club</a><a href="equipes.html" aria-current="page">Équipes</a><a href="matchs.html">Matchs</a><a href="centenaire.html">Centenaire</a><a href="partenaires.html">Partenaires</a><a href="contact.html">Contact</a></div>
  </nav>
 </header>
 <main>
-<section class="pagehead full"><img src="img/g/0ac2a1b3.jpg" alt=""><div class="wrap ph-grid"><div><span class="crumb">FC Dunières · depuis 1927</span><h1>Nos équipes</h1><p>Seniors 1 et Seniors 2.</p></div><img class="fg" src="img/g/0ac2a1b3.jpg" alt="Échauffement des Seniors du FC Dunières"></div></section>
+<section class="pagehead full"><img src="img/g/0ac2a1b3.webp" srcset="img/g/0ac2a1b3-960.webp 960w, img/g/0ac2a1b3.webp 1600w" sizes="100vw" fetchpriority="high" alt=""><div class="wrap ph-grid"><div><span class="crumb">FC Dunières · depuis 1927</span><h1>Nos équipes</h1><p>Seniors 1 et Seniors 2.</p></div><img class="fg" src="img/g/0ac2a1b3.webp" alt="Échauffement des Seniors du FC Dunières"></div></section>
 <section class="band">
  <div class="wrap">
   <p class="lead">Les seniors portent les couleurs du club chaque week-end. Le programme est publié le jeudi et les résultats le dimanche sur nos réseaux.</p>
   <div class="cards">
-   <a class="card cardlink" href="equipe-s1.html"><img class="teamshot" src="img/g/team1_t.jpg" alt="Photo d’équipe des Seniors 1" alt="Un joueur du FC Dunières frappe le ballon"><div class="in"><h3>Seniors 1</h3><p>L'équipe fanion du club. Championnat et coupes : suivez chaque journée sur nos réseaux.</p><span class="more">Voir l'effectif →</span></div></a>
-   <a class="card cardlink" href="equipe-s2.html"><img class="teamshot" src="img/g/team2_t.jpg" alt="Photo d’équipe des Seniors 2" alt="Un joueur du FC Dunières prend son élan avant un penalty"><div class="in"><h3>Seniors 2</h3><p>La réserve, pour jouer, progresser et partager l'esprit du club chaque week-end.</p><span class="more">Voir l'effectif →</span></div></a>
+   <a class="card cardlink" href="equipe-s1.html"><img class="teamshot" src="img/g/team1_t.webp" alt="Photo d’équipe des Seniors 1" alt="Un joueur du FC Dunières frappe le ballon"><div class="in"><h3>Seniors 1</h3><p>L'équipe fanion du club. Championnat et coupes : suivez chaque journée sur nos réseaux.</p><span class="more">Voir l'effectif →</span></div></a>
+   <a class="card cardlink" href="equipe-s2.html"><img class="teamshot" src="img/g/team2_t.webp" alt="Photo d’équipe des Seniors 2" alt="Un joueur du FC Dunières prend son élan avant un penalty"><div class="in"><h3>Seniors 2</h3><p>La réserve, pour jouer, progresser et partager l'esprit du club chaque week-end.</p><span class="more">Voir l'effectif →</span></div></a>
   </div>
  </div>
 </section>
 </main>
 <footer>
  <div class="wrap">
-  <div style="display:flex;gap:14px;align-items:center"><img src="img/blason.png" alt=""><div><b style="font:600 20px Oswald,sans-serif">FC Dunières</b><br><small>Depuis 1927 · 100 ans en 2027</small></div></div>
-  <small>© FC Dunières</small>
+  <div style="display:flex;gap:14px;align-items:center"><img src="img/blason-s.webp" alt=""><div><b style="font:600 20px Oswald,sans-serif">FC Dunières</b><br><small>Depuis 1927 · 100 ans en 2027</small></div></div>
+  <small>© FC Dunières · <a href="mentions-legales.html" style="color:inherit">Mentions légales</a></small>
  </div>
 </footer>
 <script>

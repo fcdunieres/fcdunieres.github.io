@@ -3,75 +3,75 @@
   "coach": {
    "nom": "Belarmino Fernandes",
    "role": "Entraîneur",
-   "photo": "img/j/fernandes-coach.jpg"
+   "photo": "img/j/fernandes-coach.webp"
   },
   "joueurs": [
    {
     "num": "",
     "nom": "Lilian Varagnat",
     "poste": "Gardien",
-    "photo": "img/j/varagnat.jpg"
+    "photo": "img/j/varagnat.webp"
    },
    {
     "num": "",
     "nom": "Robin Peyrard",
     "poste": "Défenseur",
-    "photo": "img/j/peyrard.jpg"
+    "photo": "img/j/peyrard.webp"
    },
    {
     "num": "",
     "nom": "Aurélien Almeida",
     "poste": "Milieu",
-    "photo": "img/j/almeida-a.jpg"
+    "photo": "img/j/almeida-a.webp"
    },
    {
     "num": "",
     "nom": "Illiès Angaribo",
     "poste": "Attaquant",
-    "photo": "img/j/angaribo.jpg"
+    "photo": "img/j/angaribo.webp"
    },
    {
     "num": "",
     "nom": "Yannis Moulin",
     "poste": "Défenseur",
-    "photo": "img/j/moulin.jpg"
+    "photo": "img/j/moulin.webp"
    },
    {
     "num": "",
     "nom": "Anthony Pélissier",
     "poste": "Défenseur",
-    "photo": "img/j/pelissier-a.jpg"
+    "photo": "img/j/pelissier-a.webp"
    },
    {
     "num": "",
     "nom": "Maxime Graillon",
     "poste": "Milieu",
-    "photo": "img/j/graillon.jpg",
+    "photo": "img/j/graillon.webp",
     "cap": true
    },
    {
     "num": "",
     "nom": "Lenny Duchamp",
     "poste": "Milieu",
-    "photo": "img/j/duchamp.jpg"
+    "photo": "img/j/duchamp.webp"
    },
    {
     "num": "",
     "nom": "Théo Duplay",
     "poste": "Attaquant",
-    "photo": "img/j/duplay.jpg"
+    "photo": "img/j/duplay.webp"
    },
    {
     "num": "",
     "nom": "Jules Le Jaouen",
     "poste": "Attaquant",
-    "photo": "img/j/lejaouen-j.jpg"
+    "photo": "img/j/lejaouen-j.webp"
    },
    {
     "num": "",
     "nom": "Jordan Duchamp",
     "poste": "Défenseur",
-    "photo": "img/j/duchamp-j.jpg"
+    "photo": "img/j/duchamp-j.webp"
    },
    {
     "num": "",
@@ -83,7 +83,7 @@
     "num": "",
     "nom": "Thomas Farina",
     "poste": "Attaquant",
-    "photo": "img/j/farina.jpg"
+    "photo": "img/j/farina.webp"
    },
    {
     "num": "",
@@ -101,7 +101,7 @@
     "num": "",
     "nom": "Jean Crouzoulon",
     "poste": "Défenseur",
-    "photo": "img/j/crouzoulon.jpg"
+    "photo": "img/j/crouzoulon.webp"
    },
    {
     "num": "",
@@ -121,7 +121,7 @@
   "coach": {
    "nom": "Frédéric Pelissier",
    "role": "Entraîneur",
-   "photo": "img/j/pelissier-coach.jpg"
+   "photo": "img/j/pelissier-coach.webp"
   },
   "joueurs": [
    {
@@ -134,37 +134,37 @@
     "num": "",
     "nom": "Tom Le Jaouen",
     "poste": "Milieu",
-    "photo": "img/j/lejaouen-t.jpg"
+    "photo": "img/j/lejaouen-t.webp"
    },
    {
     "num": "",
     "nom": "Jordan Almeida",
     "poste": "Défenseur",
-    "photo": "img/j/almeida.jpg"
+    "photo": "img/j/almeida.webp"
    },
    {
     "num": "",
     "nom": "Naël Sabot",
     "poste": "Attaquant",
-    "photo": "img/j/sabot.jpg"
+    "photo": "img/j/sabot.webp"
    },
    {
     "num": "",
     "nom": "Clément Muhr",
     "poste": "Milieu",
-    "photo": "img/j/muhr.jpg"
+    "photo": "img/j/muhr.webp"
    },
    {
     "num": "",
     "nom": "Nathan Frézier",
     "poste": "Milieu",
-    "photo": "img/j/frezier.jpg"
+    "photo": "img/j/frezier.webp"
    },
    {
     "num": "",
     "nom": "Louca Pélissier",
     "poste": "Attaquant",
-    "photo": "img/j/pelissier-l.jpg"
+    "photo": "img/j/pelissier-l.webp"
    },
    {
     "num": "",
@@ -206,7 +206,7 @@
     "num": "",
     "nom": "Enzo Culas",
     "poste": "Défenseur",
-    "photo": "img/j/culas.jpg"
+    "photo": "img/j/culas.webp"
    },
    {
     "num": "",
@@ -236,7 +236,7 @@
     "num": "",
     "nom": "Romain Carrot",
     "poste": "Milieu",
-    "photo": "img/j/carrot.jpg"
+    "photo": "img/j/carrot.webp"
    },
    {
     "num": "",
